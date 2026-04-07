@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+}
+
+.header {
+  background: #2f5fa7;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.btn {
+  background: #1b3f7a;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+.btn:hover{
+  background: #0a2248;
+}
+
+
+.hero {
+  height: 600px;
+  background: url('../images/1234.png');
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  padding: 40px;
+  background: #ffffff;
+  
+
+}
+
+.card {
+  display: flex;
+  gap: 20px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  background-color: rgb(255, 255, 255);
+}
+
+.img {
+  width: 150px;
+  height: 150px;
+  background: #ffffff;
+}
+
+.text h3 {
+  margin: 0;
+}
+
+.text p {
+  color: #000000;
+}
+
+.footer {
+  background:url();
+  background: #2f5fa7;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.imeg{
+  height: 40px;
+  width: 30px;
+  display: flex;
+  align-items: start;
+}
+.contacts p {
+  margin: 5px 0;
+  margin-left: 900px;
+}
+.pop{
+  width: 10px;
+  height: 10px;
+  margin-left:900px ;
+}
+.pip{
+  width: 10px;
+  height: 10px;
+  margin-left:900px ;
+}
+.lip{
+  margin-top: 5px;
+  color: #26C7EA;
+}
+.societ{
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  justify-content: center;
+}
